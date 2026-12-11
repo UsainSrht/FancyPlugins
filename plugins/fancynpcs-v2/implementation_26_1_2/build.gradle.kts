@@ -5,6 +5,7 @@ plugins {
 
 dependencies {
     paperweight.paperDevBundle("26.1.2.build.+")
+    compileOnly("net.kyori:adventure-text-serializer-ansi:4.26.1")
 
     compileOnly(project(":plugins:fancynpcs-v2:fn-v2-api"))
     compileOnly(project(":libraries:common"))
